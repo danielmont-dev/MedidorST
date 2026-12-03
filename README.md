@@ -1,6 +1,6 @@
 # Medidor ST v2.5 — Estimador Combinado de Distância, Tamanho e Inclinação
 
-# Aplicativo nativo e portátil para Windows (MedidorST.exe, build 2.5) com ícone da árvore Tamboril, desenvolvido para estimar o tamanho/altura em metros (M), a distância efetiva e a inclinação de objetos — principalmente árvores — a partir de fotos .png, .jpeg ou .jpg. Software desenvolvido para uma única solução de trabalho universitário, ainda requer melhorias para uso comercial.
+Aplicativo nativo e portátil para Windows (MedidorST.exe, build 2.5) com ícone da árvore Tamboril, desenvolvido para estimar o tamanho/altura em metros (M), a distância efetiva e a inclinação de objetos — principalmente árvores — a partir de fotos .png, .jpeg ou .jpg. Software desenvolvido para uma única solução de trabalho universitário, ainda requer melhorias para uso comercial.
 
 # Download e Execução por Terceiros
 
